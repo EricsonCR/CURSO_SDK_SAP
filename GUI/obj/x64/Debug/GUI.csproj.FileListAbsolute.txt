@@ -1,0 +1,15 @@
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\GUI\bin\x64\Debug\GUI.exe.config
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\GUI\bin\x64\Debug\GUI.exe
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\GUI\bin\x64\Debug\GUI.pdb
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\GUI\bin\x64\Debug\BE.dll
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\GUI\bin\x64\Debug\LN.dll
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\GUI\bin\x64\Debug\BE.pdb
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\GUI\bin\x64\Debug\LN.pdb
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\GUI\obj\x64\Debug\GUI.csproj.AssemblyReference.cache
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\GUI\obj\x64\Debug\GUI.Form1.resources
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\GUI\obj\x64\Debug\GUI.Properties.Resources.resources
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\GUI\obj\x64\Debug\GUI.csproj.GenerateResource.cache
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\GUI\obj\x64\Debug\GUI.csproj.CoreCompileInputs.cache
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\GUI\obj\x64\Debug\GUI.csproj.Up2Date
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\GUI\obj\x64\Debug\GUI.exe
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\GUI\obj\x64\Debug\GUI.pdb

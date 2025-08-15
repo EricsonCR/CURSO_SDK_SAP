@@ -1,0 +1,6 @@
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\BE\bin\Debug\BE.dll
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\BE\bin\Debug\BE.pdb
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\BE\obj\Debug\BE.csproj.AssemblyReference.cache
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\BE\obj\Debug\BE.csproj.CoreCompileInputs.cache
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\BE\obj\Debug\BE.dll
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\BE\obj\Debug\BE.pdb

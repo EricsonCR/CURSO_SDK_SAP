@@ -1,0 +1,13 @@
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\LN\bin\x86\Debug\LN.dll
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\LN\bin\x86\Debug\LN.pdb
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\LN\bin\x86\Debug\BE.dll
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\LN\bin\x86\Debug\BE.pdb
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\LN\obj\x86\Debug\LN.csproj.AssemblyReference.cache
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\LN\obj\x86\Debug\Interop.SAPbobsCOM.dll
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\LN\obj\x86\Debug\LN.csproj.ResolveComReference.cache
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\LN\obj\x86\Debug\LN.csproj.CoreCompileInputs.cache
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\LN\obj\x86\Debug\LN.csproj.Up2Date
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\LN\obj\x86\Debug\LN.dll
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\LN\obj\x86\Debug\LN.pdb
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\LN\bin\x86\Debug\Frame.dll
+C:\workspace-visual-studio-2022\CURSO_SAP_S1\LN\bin\x86\Debug\Frame.pdb
